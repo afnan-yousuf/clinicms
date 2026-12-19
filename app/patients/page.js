@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-export default function readpatient() {
+export default function ReadPatient() {
   const baseURL = process.env.BASEURL;
   const [patients, setPatients] = useState([]);
   const [loading, setLoading] = useState(true);
